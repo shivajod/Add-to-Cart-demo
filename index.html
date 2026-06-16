@@ -1,0 +1,87 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+        <div class="nav">
+
+            <div class="logo">
+                <img src="logo.png" alt="">
+                <p>NOVA SHOP</p>
+            </div>
+
+            <div class="home">
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Category</a>
+            </div>
+
+            <div class="contact">
+                <button class="sign">Sign in</button>
+            </div>
+
+        </div>
+
+        <!-- content -->
+
+        <div class="content">
+            <div class="filter">
+                <h1>Filter</h1>
+                <hr>
+
+                <div class="fav">
+                    <p id="head">Only Fav</p>
+                    <input type="checkbox" id="cbox">
+                </div>
+                
+                <p>$ Price</p>
+                <div class="mbox">
+                    <input type="number" id="min" placeholder="Min">
+                    <input type="number" id="max" placeholder="Max">
+                </div>
+
+                <button id="done" onclick="priceFilter()">Done</button>
+
+                
+                <div class="select">
+                    <select id="Category">
+                    <option >Category</option>
+                    <option value="shirt">Shirt</option>
+                    <option value="bag">bag</option>
+                    <option value="electronics">Electronics</option>
+                </select>
+                <button onclick="findCategory()">Find</button>
+
+                </div>
+                
+
+                <p id="rate">Rate</p>
+                <div class="rangebox">
+                    <input type="range" id="range" min="1" max="5">
+                    <button onclick="rateFilter()">Show</button>
+                </div>
+
+                <!-- <h3>Min 1</h3>
+                <h3>Min 2</h3> -->
+                
+                <div class="searchbox">
+                    <input type="text" placeholder="search" id="search">
+                    <button onclick="check()" id="find">Search</button>
+                </div>
+                <button onclick="remove()" id="remove">clear filter</button>
+
+            </div>
+
+            <div class="con">
+            <div class="product" id="result"></div>
+            </div>
+
+            
+
+        </div>
+    <script src="./task.js"></script>
+</body>
+</html>
